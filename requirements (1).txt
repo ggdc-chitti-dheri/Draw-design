@@ -1,0 +1,6 @@
+streamlit
+streamlit-drawable-canvas-fix
+opencv-python-headless
+numpy
+pillow
+groq
